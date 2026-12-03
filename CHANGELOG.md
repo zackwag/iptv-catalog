@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.10](https://github.com/zackwag/iptv-catalog/compare/v1.4.9...v1.4.10) (2026-12-03)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump cronstrue from 3.43.0 to 3.51.0 in /frontend ([#160](https://github.com/zackwag/iptv-catalog/issues/160)) ([561c60e](https://github.com/zackwag/iptv-catalog/commit/561c60e852d471371ca8aba2af8fd5314e09a144))
+* **deps:** bump react-router-dom from 7.18.6 to 7.18.7 in /frontend ([#161](https://github.com/zackwag/iptv-catalog/issues/161)) ([7bf91aa](https://github.com/zackwag/iptv-catalog/commit/7bf91aac800d12fe70321570c72d336758229ce3))
+
 ## [1.4.9](https://github.com/zackwag/iptv-catalog/compare/v1.4.8...v1.4.9) (2026-11-27)
 
 
