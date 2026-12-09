@@ -33,7 +33,7 @@
     "node-cron": "^4.6.0",
     "node-fetch": "^3.3.2",
     "socks-proxy-agent": "^10.1.0",
-    "xmlbuilder2": "^4.0.3"
+    "xmlbuilder2": "^4.1.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
