@@ -7,7 +7,7 @@
     "build": "tsc",
     "build:local": "tsc && npm run build --prefix frontend && cp -r frontend/dist public",
     "start": "node dist/index.js",
-    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "dev": "tsx watch src/index.ts",
     "lint": "eslint src/",
     "lint:fix": "eslint src/ --fix",
     "test": "vitest run",
@@ -50,7 +50,7 @@
     "lint-staged": "^17.7.0",
     "prettier": "^3.10.2",
     "supertest": "^7.3.2",
-    "ts-node-dev": "^2.0.0",
+    "tsx": "^4.23.15",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.74.0",
     "vitest": "^5.1.2"

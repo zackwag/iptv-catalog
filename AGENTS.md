@@ -19,7 +19,7 @@ npm ci --prefix frontend
 ## Build / Run
 
 ```
-npm run dev                    # backend dev server (ts-node-dev, auto-reload)
+npm run dev                    # backend dev server (tsx watch, auto-reload)
 npm run dev --prefix frontend    # frontend dev server (Vite)
 npm run build:local              # tsc build + frontend build, copied into public/
 npm start                        # run the built backend (dist/index.js)
