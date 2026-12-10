@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.12](https://github.com/zackwag/iptv-catalog/compare/v1.4.11...v1.4.12) (2026-12-10)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump cronstrue from 3.64.0 to 3.66.0 in /frontend in the production group ([#186](https://github.com/zackwag/iptv-catalog/issues/186)) ([a523096](https://github.com/zackwag/iptv-catalog/commit/a523096c35a0f35033d7492c243eae2d1b0ff54f))
+* **deps:** bump cronstrue in /frontend in the production group ([a523096](https://github.com/zackwag/iptv-catalog/commit/a523096c35a0f35033d7492c243eae2d1b0ff54f))
+
 ## [1.4.11](https://github.com/zackwag/iptv-catalog/compare/v1.4.10...v1.4.11) (2026-12-09)
 
 
