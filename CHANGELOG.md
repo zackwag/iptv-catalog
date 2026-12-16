@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.13](https://github.com/zackwag/iptv-catalog/compare/v1.4.12...v1.4.13) (2026-12-16)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump the production group in /frontend with 2 updates ([#190](https://github.com/zackwag/iptv-catalog/issues/190)) ([2cebadc](https://github.com/zackwag/iptv-catalog/commit/2cebadcce37c9ae84d3c15468e32c1a8ffe6d325))
+* **deps:** bump xmlbuilder2 from 4.1.0 to 5.1.1 ([#192](https://github.com/zackwag/iptv-catalog/issues/192)) ([91acb70](https://github.com/zackwag/iptv-catalog/commit/91acb707f41555c237cd60447ea29f5e564d8184))
+
 ## [1.4.12](https://github.com/zackwag/iptv-catalog/compare/v1.4.11...v1.4.12) (2026-12-10)
 
 
