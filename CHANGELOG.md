@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.15](https://github.com/zackwag/iptv-catalog/compare/v1.4.14...v1.4.15) (2026-12-24)
+
+
+### Miscellaneous Chores
+
+* **deps:** reapply xmlbuilder2 5.1.4 bump ([#203](https://github.com/zackwag/iptv-catalog/issues/203)) ([cd43f74](https://github.com/zackwag/iptv-catalog/commit/cd43f74de9d841870f387a97c2c84c0d52d30013))
+
 ## [1.4.14](https://github.com/zackwag/iptv-catalog/compare/v1.4.13...v1.4.14) (2026-12-23)
 
 
