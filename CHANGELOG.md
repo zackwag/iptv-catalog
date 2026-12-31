@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.16](https://github.com/zackwag/iptv-catalog/compare/v1.4.15...v1.4.16) (2026-12-31)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump js-yaml from 4.3.2 to 4.3.3 ([#210](https://github.com/zackwag/iptv-catalog/issues/210)) ([bb3a119](https://github.com/zackwag/iptv-catalog/commit/bb3a119c3a86b0d2f901953735f7f2a9e9ae5198))
+* **deps:** bump the production group with 3 updates ([#207](https://github.com/zackwag/iptv-catalog/issues/207)) ([3fd989b](https://github.com/zackwag/iptv-catalog/commit/3fd989b1102bdd0dc8c5949671f30cac5aa51070))
+
 ## [1.4.15](https://github.com/zackwag/iptv-catalog/compare/v1.4.14...v1.4.15) (2026-12-24)
 
 
