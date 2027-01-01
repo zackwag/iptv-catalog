@@ -11,6 +11,9 @@ updates:
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
+      day: "saturday"
+      time: "06:00"
+      timezone: "America/New_York"
       interval: "weekly"
     commit-message:
       prefix: "chore"
@@ -27,6 +30,9 @@ updates:
   - package-ecosystem: "npm"
     directory: "/frontend"
     schedule:
+      day: "saturday"
+      time: "06:00"
+      timezone: "America/New_York"
       interval: "weekly"
     commit-message:
       prefix: "chore"
@@ -50,6 +56,9 @@ updates:
   - package-ecosystem: "docker"
     directory: "/"
     schedule:
+      day: "saturday"
+      time: "06:00"
+      timezone: "America/New_York"
       interval: "weekly"
     commit-message:
       prefix: "chore"
@@ -61,6 +70,9 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
+      day: "saturday"
+      time: "06:00"
+      timezone: "America/New_York"
       interval: "weekly"
     commit-message:
       prefix: "ci"
